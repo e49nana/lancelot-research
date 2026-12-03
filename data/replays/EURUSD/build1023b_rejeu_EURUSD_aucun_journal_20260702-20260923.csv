@@ -1,0 +1,155 @@
+heure;symbole;evenement;sens;zone;entree;stop;objectif;ratio;lots;resultat;mode;detail;decision;motif;build
+2026.07.02 01:00:00;EURUSD;ORDRE;vente;H1|4|1782864000;1.14209;1.14253;1.14077;10.64;11.36;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.02 11:48:40;EURUSD;REMPLI;vente;H1|4|1782864000;1.14209;;;;11.36;;AUTO;LCT|;;;2026.10.23b
+2026.07.02 12:04:40;EURUSD;BREAK_EVEN;vente;H1|4|1782864000;1.14209;1.14209;;1.00;11.36;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.07.02 12:29:20;EURUSD;AJOUT;vente;M5|1|1782993000;1.14179;1.14227;1.14035;9.13;10.41;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , ajout (entonnoir non exige);;;2026.10.23b
+2026.07.02 12:31:40;EURUSD;AJOUT;vente;M5|4|1782993300;1.14179;1.14227;1.14035;9.13;10.41;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , ajout (entonnoir non exige);;;2026.10.23b
+2026.07.02 13:04:40;EURUSD;MOITIE;vente;H1|4|1782864000;1.14209;1.14209;;3.00;5.68;;AUTO;moitie a 3.0 R (S4);;;2026.10.23b
+2026.07.02 13:04:40;EURUSD;CLOTURE_PARTIELLE;vente;H1|4|1782864000;1.14075;;;;5.68;761.12;AUTO;gain 3.05 R;;;2026.10.23b
+2026.07.02 15:30:40;EURUSD;CLOTURE;vente;H1|4|1782864000;1.14209;;;;5.68;;AUTO;BE;;;2026.10.23b
+2026.07.02 15:30:40;EURUSD;REMPLI;vente;M5|1|1782993000;1.14179;;;;10.41;;AUTO;LCT+|;;;2026.10.23b
+2026.07.02 15:30:59;EURUSD;ORDRE;vente;M15|4|1782151200;1.14447;1.14492;1.14312;15.69;11.11;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.02 15:30:59;EURUSD;CLOTURE;vente;M5|1|1782993000;1.14227;;;;10.41;-499.68;AUTO;perte -1.00 R;;;2026.10.23b
+2026.07.02 15:33:40;EURUSD;REMPLI;vente;M15|4|1782151200;1.14447;;;;11.11;;AUTO;LCT|;;;2026.10.23b
+2026.07.02 15:34:40;EURUSD;ORDRE;vente;M15|6|1782141300;1.14599;1.14634;1.14494;24.51;14.28;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.02 15:34:40;EURUSD;CLOTURE;vente;M15|4|1782151200;1.14492;;;;11.11;-499.95;AUTO;perte -1.00 R;;;2026.10.23b
+2026.07.02 15:36:40;EURUSD;REMPLI;vente;M15|6|1782141300;1.14599;;;;14.28;;AUTO;LCT|;;;2026.10.23b
+2026.07.02 15:37:20;EURUSD;BREAK_EVEN;vente;M15|6|1782141300;1.14599;1.14599;;1.00;14.28;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.07.02 15:39:40;EURUSD;ORDRE;vente;M15|1|1781905500;1.14766;1.14832;1.14568;15.53;7.57;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.02 15:39:40;EURUSD;CLOTURE;vente;M15|6|1782141300;1.14599;;;;14.28;;AUTO;BE;;;2026.10.23b
+2026.07.15 21:03:40;EURUSD;REMPLI;vente;M15|1|1781905500;1.14766;;;;7.57;;AUTO;LCT|;;;2026.10.23b
+2026.07.15 21:50:40;EURUSD;BREAK_EVEN;vente;M15|1|1781905500;1.14766;1.14766;;1.00;7.57;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.07.15 21:50:59;EURUSD;AJOUT;vente;M5|6|1784150700;1.14785;1.14831;1.14647;12.09;10.86;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , ajout (entonnoir non exige);;;2026.10.23b
+2026.07.15 22:35:00;EURUSD;AJOUT;vente;M5|1|1784153700;1.14715;1.14767;1.14559;9.35;9.61;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , ajout (entonnoir non exige);;;2026.10.23b
+2026.07.16 03:01:40;EURUSD;REMPLI;vente;M5|1|1784153700;1.14715;;;;9.61;;AUTO;LCT+|;;;2026.10.23b
+2026.07.16 04:37:40;EURUSD;BREAK_EVEN;vente;M5|1|1784153700;1.14715;1.14715;;1.00;9.61;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.07.16 05:05:00;EURUSD;STOP_SUIVEUR;vente;M5|1|1784153700;1.14715;1.14692;;;9.61;;AUTO;derriere M5|1|1784177400;;;2026.10.23b
+2026.07.16 05:10:00;EURUSD;STOP_SUIVEUR;vente;M5|1|1784153700;1.14715;1.14686;;;9.61;;AUTO;derriere M5|4|1784177700;;;2026.10.23b
+2026.07.16 06:26:20;EURUSD;CLOTURE;vente;M5|1|1784153700;1.14686;;;;9.61;278.69;AUTO;gain 0.56 R;;;2026.10.23b
+2026.07.16 09:00:00;EURUSD;STOP_SUIVEUR;vente;M15|1|1781905500;1.14766;1.14699;;;7.57;;AUTO;derriere M15|1|1784189700;;;2026.10.23b
+2026.07.16 09:56:20;EURUSD;ANNULE;vente;M5|6|1784150700;1.14785;;;;;;AUTO;ajout sans position;;;2026.10.23b
+2026.07.16 09:56:20;EURUSD;ORDRE;vente;M5|6|1784150700;1.14785;1.14830;1.14650;12.36;11.11;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.16 09:56:20;EURUSD;CLOTURE;vente;M15|1|1781905500;1.14699;;;;7.57;507.19;AUTO;gain 1.02 R;;;2026.10.23b
+2026.07.30 13:16:40;EURUSD;REMPLI;vente;M5|6|1784150700;1.14785;;;;11.11;;AUTO;LCT|;;;2026.10.23b
+2026.07.30 13:19:40;EURUSD;BREAK_EVEN;vente;M5|6|1784150700;1.14785;1.14785;;1.00;11.11;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.07.30 13:40:40;EURUSD;ORDRE;vente;M30|4|1781778600;1.15105;1.15156;1.14952;8.33;9.80;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.30 13:40:40;EURUSD;CLOTURE;vente;M5|6|1784150700;1.14785;;;;11.11;;AUTO;BE;;;2026.10.23b
+2026.07.30 16:52:40;EURUSD;REMPLI;vente;M30|4|1781778600;1.15105;;;;9.80;;AUTO;LCT|;;;2026.10.23b
+2026.07.30 16:55:20;EURUSD;ORDRE;vente;M30|4|1781728200;1.15908;1.15983;1.15683;16.37;6.66;;AUTO;direction baisse , centre D1 Har H 1.18506-1.18642, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.30 16:55:20;EURUSD;CLOTURE;vente;M30|4|1781778600;1.15156;;;;9.80;-499.80;AUTO;perte -1.00 R;;;2026.10.23b
+2026.08.17 09:28:40;EURUSD;REMPLI;vente;M30|4|1781728200;1.15908;;;;6.66;;AUTO;LCT|;;;2026.10.23b
+2026.08.17 10:16:40;EURUSD;SIGNAL;achat;M5|3|1786960800;1.15958;1.15922;1.16066;1.72;13.88;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , sans entonnoir , zone forte a 1.7 R : signal seulement;;;2026.10.23b
+2026.08.17 10:16:40;EURUSD;CLOTURE;vente;M30|4|1781728200;1.15983;;;;6.66;-499.50;AUTO;perte -1.00 R;;;2026.10.23b
+2026.08.17 11:15:40;EURUSD;SIGNAL;achat;M15|2|1786962600;1.16082;1.16039;1.16211;;11.62;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.08.17 11:26:20;EURUSD;ORDRE;achat;M5|3|1786960800;1.15958;1.15922;1.16066;4.69;13.88;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.08.17 11:55:40;EURUSD;REMPLI;achat;M5|3|1786960800;1.15958;;;;13.88;;AUTO;LCT|;;;2026.10.23b
+2026.08.17 11:58:40;EURUSD;BREAK_EVEN;achat;M5|3|1786960800;1.15958;1.15958;;1.00;13.88;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.08.17 13:00:40;EURUSD;ORDRE;achat;M15|3|1786959000;1.15922;1.15884;1.16036;5.39;13.15;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.08.17 13:00:40;EURUSD;CLOTURE;achat;M5|3|1786960800;1.15958;;;;13.88;;AUTO;BE;;;2026.10.23b
+2026.08.17 13:39:40;EURUSD;REMPLI;achat;M15|3|1786959000;1.15922;;;;13.15;;AUTO;LCT|;;;2026.10.23b
+2026.08.17 14:18:40;EURUSD;ORDRE;achat;M15|3|1786957200;1.15872;1.15825;1.16013;5.43;10.63;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.08.17 14:18:40;EURUSD;CLOTURE;achat;M15|3|1786959000;1.15884;;;;13.15;-499.70;AUTO;perte -1.00 R;;;2026.10.23b
+2026.08.17 15:27:20;EURUSD;REMPLI;achat;M15|3|1786957200;1.15872;;;;10.63;;AUTO;LCT|;;;2026.10.23b
+2026.08.17 15:28:40;EURUSD;BREAK_EVEN;achat;M15|3|1786957200;1.15872;1.15872;;1.00;10.63;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.08.17 15:55:00;EURUSD;AJOUT;achat;M5|2|1786981200;1.15942;1.15887;1.16107;3.36;9.09;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , ajout (entonnoir non exige);;;2026.10.23b
+2026.08.17 16:00:00;EURUSD;AJOUT;achat;M5|3|1786981500;1.15942;1.15895;1.16083;3.94;10.63;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , ajout (entonnoir non exige);;;2026.10.23b
+2026.08.17 16:15:00;EURUSD;STOP_SUIVEUR;achat;M15|3|1786957200;1.15872;1.15882;;;10.63;;AUTO;derriere M15|3|1786979700;;;2026.10.23b
+2026.08.17 16:38:40;EURUSD;REFUS;achat;M5|2|1786981200;1.15942;1.15887;1.16107;3.36;9.09;;AUTO;retcode 10019;;;2026.10.23b
+2026.08.17 16:47:40;EURUSD;ORDRE;achat;M5|3|1786958400;1.15867;1.15829;1.15981;6.84;13.15;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.08.17 16:47:40;EURUSD;CLOTURE;achat;M15|3|1786957200;1.15882;;;;10.63;106.30;AUTO;gain 0.21 R;;;2026.10.23b
+2026.08.17 17:54:40;EURUSD;REMPLI;achat;M5|3|1786958400;1.15867;;;;13.15;;AUTO;LCT|;;;2026.10.23b
+2026.08.17 18:17:40;EURUSD;CLOTURE;achat;M5|3|1786958400;1.15829;;;;13.15;-499.70;AUTO;perte -1.00 R;;;2026.10.23b
+2026.08.18 01:00:00;EURUSD;ORDRE;achat;M30|3|1787002200;1.15747;1.15701;1.15885;8.26;10.86;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.08.18 06:26:40;EURUSD;REMPLI;achat;M30|3|1787002200;1.15747;;;;10.86;;AUTO;LCT|;;;2026.10.23b
+2026.08.18 07:17:20;EURUSD;ORDRE;achat;M5|3|1786716300;1.15573;1.15538;1.15678;15.83;14.28;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 4 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.08.18 07:17:20;EURUSD;CLOTURE;achat;M30|3|1787002200;1.15701;;;;10.86;-499.56;AUTO;perte -1.00 R;;;2026.10.23b
+2026.09.14 09:07:20;EURUSD;REMPLI;achat;M5|3|1786716300;1.15573;;;;14.28;;AUTO;LCT|;;;2026.10.23b
+2026.09.14 09:08:40;EURUSD;BREAK_EVEN;achat;M5|3|1786716300;1.15573;1.15573;;1.00;14.28;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.09.14 09:15:40;EURUSD;ORDRE;achat;M5|2|1786714800;1.15554;1.15518;1.15662;12.14;13.88;;AUTO;direction hausse , centre D1 Har B 1.15882-1.16258, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.09.14 09:15:40;EURUSD;CLOTURE;achat;M5|3|1786716300;1.15573;;;;14.28;;AUTO;BE;;;2026.10.23b
+2026.09.14 09:16:40;EURUSD;REMPLI;achat;M5|2|1786714800;1.15554;;;;13.88;;AUTO;LCT|;;;2026.10.23b
+2026.09.14 09:20:40;EURUSD;ORDRE;achat;M15|5|1786698000;1.15414;1.15373;1.15537;14.07;12.19;;AUTO;direction hausse , centre D1 Har B 1.15882-1.16258, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.09.14 09:20:40;EURUSD;CLOTURE;achat;M5|2|1786714800;1.15518;;;;13.88;-499.68;AUTO;perte -1.00 R;;;2026.10.23b
+2026.09.14 11:01:40;EURUSD;REMPLI;achat;M15|5|1786698000;1.15414;;;;12.19;;AUTO;LCT|;;;2026.10.23b
+2026.09.14 11:13:40;EURUSD;ORDRE_MARCHE;achat;H1|2|1786676400;1.15373;1.15314;1.15550;10.47;8.47;;AUTO;direction hausse , centre D1 Har B 1.15882-1.16258, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.09.14 11:13:40;EURUSD;CLOTURE;achat;M15|5|1786698000;1.15373;;;;12.19;-499.79;AUTO;perte -1.00 R;;;2026.10.23b
+2026.09.14 11:13:40;EURUSD;REMPLI;achat;H1|2|1786676400;1.15373;;;;8.47;;AUTO;LCT|;;;2026.10.23b
+2026.09.14 12:29:40;EURUSD;BREAK_EVEN;achat;H1|2|1786676400;1.15373;1.15373;;1.00;8.47;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.09.14 12:29:59;EURUSD;AJOUT;achat;M5|2|1789385700;1.15393;1.15339;1.15555;11.07;9.25;;AUTO;direction hausse , centre D1 Har B 1.15882-1.16258, 0 zone(s) H4 , ajout (entonnoir non exige);;;2026.10.23b
+2026.09.14 13:02:40;EURUSD;REMPLI;achat;M5|2|1789385700;1.15393;;;;9.25;;AUTO;LCT+|;;;2026.10.23b
+2026.09.14 13:21:40;EURUSD;CLOTURE;achat;H1|2|1786676400;1.15373;;;;8.47;;AUTO;BE;;;2026.10.23b
+2026.09.14 14:14:40;EURUSD;BREAK_EVEN;achat;M5|2|1789385700;1.15393;1.15393;;1.00;9.25;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.09.14 14:20:00;EURUSD;STOP_SUIVEUR;achat;M5|2|1789385700;1.15393;1.15398;;;9.25;;AUTO;derriere M5|3|1789394700;;;2026.10.23b
+2026.09.14 14:40:00;EURUSD;STOP_SUIVEUR;achat;M5|2|1789385700;1.15393;1.15444;;;9.25;;AUTO;derriere M5|2|1789395900;;;2026.10.23b
+2026.09.14 14:46:40;EURUSD;ORDRE;achat;M5|3|1789394700;1.15436;1.15398;1.15550;14.61;13.15;;AUTO;direction hausse , centre D1 Har B 1.15882-1.16258, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.09.14 14:46:40;EURUSD;CLOTURE;achat;M5|2|1789385700;1.15444;;;;9.25;471.75;AUTO;gain 0.94 R;;;2026.10.23b
+2026.09.14 15:21:40;EURUSD;REMPLI;achat;M5|3|1789394700;1.15436;;;;13.15;;AUTO;LCT|;;;2026.10.23b
+2026.09.14 15:30:40;EURUSD;CLOTURE;achat;M5|3|1789394700;1.15398;;;;13.15;-499.70;AUTO;perte -1.00 R;;;2026.10.23b
+2026.09.15 01:06:20;EURUSD;ORDRE;achat;M15|3|1789406100;1.15353;1.15294;1.15530;10.81;8.47;;AUTO;direction hausse , centre D1 Har B 1.15882-1.16258 (cassee), 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.09.15 07:23:40;EURUSD;REMPLI;achat;M15|3|1789406100;1.15353;;;;8.47;;AUTO;LCT|;;;2026.10.23b
+2026.09.15 09:20:40;EURUSD;ORDRE;achat;M15|2|1786614300;1.15183;1.15140;1.15312;18.79;11.62;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.09.15 09:20:40;EURUSD;CLOTURE;achat;M15|3|1789406100;1.15294;;;;8.47;-499.73;AUTO;perte -1.00 R;;;2026.10.23b
+2026.09.16 21:01:40;EURUSD;REMPLI;achat;M15|2|1786614300;1.15183;;;;11.62;;AUTO;LCT|;;;2026.10.23b
+2026.09.16 21:02:20;EURUSD;ORDRE;achat;M15|3|1785516300;1.14712;1.14642;1.14922;18.27;7.14;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446 (cassee), 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.09.16 21:02:20;EURUSD;CLOTURE;achat;M15|2|1786614300;1.15140;;;;11.62;-499.66;AUTO;perte -1.00 R;;;2026.10.23b
+2026.09.16 21:54:20;EURUSD;REMPLI;achat;M15|3|1785516300;1.14712;;;;7.14;;AUTO;LCT|;;;2026.10.23b
+2026.09.16 22:03:40;EURUSD;BREAK_EVEN;achat;M15|3|1785516300;1.14712;1.14712;;1.00;7.14;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.09.16 22:09:40;EURUSD;ORDRE;achat;M15|3|1785411900;1.14514;1.14461;1.14673;27.87;9.43;;AUTO;direction hausse , centre D1 Ava2 H 1.15084-1.15446 (cassee), 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.09.16 22:09:40;EURUSD;CLOTURE;achat;M15|3|1785516300;1.14712;;;;7.14;;AUTO;BE;;;2026.10.23b
+2026.09.22 10:54:40;EURUSD;REMPLI;achat;M15|3|1785411900;1.14514;;;;9.43;;AUTO;LCT|;;;2026.10.23b
+2026.09.22 11:00:40;EURUSD;SIGNAL;vente;M5|1|1790073600;1.14548;1.14613;1.14353;;7.69;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 11:00:40;EURUSD;CLOTURE;achat;M15|3|1785411900;1.14461;;;;9.43;-499.79;AUTO;perte -1.00 R;;;2026.10.23b
+2026.09.22 11:15:00;EURUSD;SIGNAL;vente;M5|1|1790074800;1.14421;1.14493;1.14205;;6.94;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 11:35:00;EURUSD;SIGNAL;vente;M5|1|1790076000;1.14374;1.14424;1.14224;;10.00;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 11:42:59;EURUSD;SIGNAL;vente;M5|4|1790073300;1.14573;1.14613;1.14453;;12.50;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 11:50:59;EURUSD;SIGNAL;vente;M30|4|1790069400;1.14617;1.14674;1.14446;;8.77;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 11:52:40;EURUSD;SIGNAL;vente;M30|6|1790060400;1.14755;1.14803;1.14611;1.56;10.41;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 1.6 R : signal seulement;;;2026.10.23b
+2026.09.22 14:25:00;EURUSD;SIGNAL;vente;M5|1|1790086200;1.14610;1.14648;1.14496;;13.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 15:45:00;EURUSD;SIGNAL;vente;M5|6|1790090400;1.14652;1.14685;1.14553;;15.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 16:00:00;EURUSD;SIGNAL;vente;M15|4|1790090100;1.14623;1.14681;1.14449;;8.62;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 16:15:00;EURUSD;SIGNAL;vente;M15|6|1790089200;1.14623;1.14681;1.14449;;8.62;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 16:30:00;EURUSD;SIGNAL;vente;M5|6|1790093100;1.14572;1.14605;1.14473;;15.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 16:36:40;EURUSD;SIGNAL;vente;M15|1|1790091900;1.14565;1.14613;1.14421;;10.41;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 17:30:00;EURUSD;SIGNAL;vente;M5|1|1790097300;1.14496;1.14529;1.14397;;15.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 18:10:00;EURUSD;SIGNAL;vente;M5|4|1790099700;1.14412;1.14454;1.14286;;11.90;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 18:15:00;EURUSD;SIGNAL;vente;M5|6|1790099400;1.14412;1.14454;1.14286;;11.90;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 18:30:00;EURUSD;SIGNAL;vente;M30|1|1790092800;1.14524;1.14587;1.14335;;7.93;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 18:35:00;EURUSD;SIGNAL;vente;M5|4|1790101200;1.14412;1.14449;1.14301;;13.51;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 19:00:00;EURUSD;SIGNAL;vente;M15|4|1790100900;1.14368;1.14426;1.14194;;8.62;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 19:05:00;EURUSD;SIGNAL;vente;M5|4|1790103000;1.14325;1.14360;1.14220;;14.28;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 20:30:00;EURUSD;SIGNAL;vente;M15|4|1790106300;1.14355;1.14396;1.14232;;12.19;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.22 22:41:40;EURUSD;SIGNAL;vente;M30|6|1790087400;1.14621;1.14681;1.14441;;8.33;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 01:25:00;EURUSD;SIGNAL;vente;M5|1|1790125200;1.14483;1.14518;1.14378;;14.28;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 01:30:00;EURUSD;SIGNAL;vente;M15|1|1790117100;1.14479;1.14550;1.14266;;7.04;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 02:05:00;EURUSD;SIGNAL;vente;M5|1|1790127900;1.14461;1.14496;1.14356;;14.28;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 04:00:00;EURUSD;SIGNAL;vente;M15|1|1790132400;1.14465;1.14504;1.14348;;12.82;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 04:30:00;EURUSD;SIGNAL;vente;M15|6|1790133300;1.14473;1.14506;1.14374;;15.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 05:45:00;EURUSD;SIGNAL;vente;M15|1|1790139600;1.14363;1.14417;1.14201;;9.25;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 06:00:00;EURUSD;SIGNAL;vente;M30|4|1790137800;1.14379;1.14417;1.14265;;13.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 06:20:00;EURUSD;SIGNAL;vente;M5|1|1790143500;1.14321;1.14360;1.14204;;12.82;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 06:30:00;EURUSD;SIGNAL;vente;M15|6|1790140500;1.14361;1.14394;1.14262;;15.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 06:45:00;EURUSD;SIGNAL;vente;M15|1|1790143200;1.14326;1.14362;1.14218;;13.88;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 07:35:00;EURUSD;SIGNAL;vente;M5|1|1790148000;1.14288;1.14322;1.14186;;14.70;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 2 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 08:30:00;EURUSD;SIGNAL;vente;M30|4|1790146800;1.14275;1.14319;1.14143;;11.36;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 09:00:00;EURUSD;SIGNAL;vente;M5|1|1790153100;1.14258;1.14291;1.14159;;15.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 09:00:20;EURUSD;SIGNAL;vente;M30|1|1790148600;1.14267;1.14319;1.14111;;9.61;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 09:20:00;EURUSD;SIGNAL;vente;M5|6|1790153700;1.14258;1.14291;1.14159;;15.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 09:35:00;EURUSD;SIGNAL;vente;M5|4|1790155200;1.14249;1.14283;1.14147;;14.70;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 10:00:00;EURUSD;SIGNAL;vente;M5|4|1790156700;1.14269;1.14307;1.14155;;13.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 10:45:00;EURUSD;SIGNAL;vente;M15|1|1790157600;1.14225;1.14263;1.14111;;13.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 10:50:00;EURUSD;SIGNAL;vente;M5|1|1790159100;1.14236;1.14283;1.14095;;10.63;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 12:05:00;EURUSD;SIGNAL;vente;M5|4|1790163300;1.14202;1.14249;1.14061;;10.63;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 12:40:00;EURUSD;SIGNAL;vente;M5|1|1790165700;1.14130;1.14167;1.14019;;13.51;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 12:45:00;EURUSD;SIGNAL;vente;M5|6|1790166000;1.14135;1.14168;1.14036;;15.15;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 13:04:40;EURUSD;SIGNAL;vente;M5|1|1790165100;1.14138;1.14175;1.14027;;13.51;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 14:25:00;EURUSD;SIGNAL;vente;M5|4|1790172600;1.14178;1.14222;1.14046;;11.36;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 14:30:00;EURUSD;SIGNAL;vente;M5|6|1790172300;1.14178;1.14222;1.14046;;11.36;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 14:45:00;EURUSD;SIGNAL;vente;M15|4|1790172000;1.14161;1.14222;1.13978;;8.19;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 15:30:00;EURUSD;SIGNAL;vente;M30|1|1790172000;1.14115;1.14186;1.13902;;7.04;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 17:45:00;EURUSD;SIGNAL;vente;M15|4|1790182800;1.13969;1.14006;1.13858;;13.51;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 17:50:00;EURUSD;SIGNAL;vente;M5|1|1790184900;1.13921;1.13958;1.13810;;13.51;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 19:35:00;EURUSD;SIGNAL;vente;M5|4|1790190900;1.13923;1.13972;1.13776;;10.20;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 19:50:00;EURUSD;SIGNAL;vente;M5|4|1790192100;1.13883;1.13935;1.13727;;9.61;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 20:10:00;EURUSD;SIGNAL;vente;M5|4|1790193300;1.13771;1.13807;1.13663;;13.88;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 20:20:00;EURUSD;SIGNAL;vente;M5|4|1790193900;1.13724;1.13765;1.13601;;12.19;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir , zone forte a 0.0 R : signal seulement;;;2026.10.23b
+2026.09.23 20:54:40;EURUSD;ORDRE;vente;M15|4|1790172000;1.14161;1.14222;1.13978;3.31;8.19;;AUTO;direction baisse , centre D1 Har H 1.14639-1.15431, 4 zone(s) H4 , sans entonnoir;;;2026.10.23b
