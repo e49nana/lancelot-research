@@ -1,0 +1,11 @@
+heure;symbole;evenement;sens;zone;direction;centre;fondamental;entree;stop;repere;ratio;lots;risque;remarque;resultat;classe;R;respecte_le_plan;lecon
+2026.07.01 01:02:20;XAUUSD;PLAN SIGNAL;achat;M30|5|1782806400;hausse (Lancelot);centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , entonnoir D1 3927.13-4024.23; , technique seul;3983.20;3976.07;4004.59;0.68;7.01;499.81;zone forte a 0.7 R : signal seulement;;;;;
+2026.07.01 04:05:59;XAUUSD;PLAN SIGNAL;achat;M15|5|1782808200;hausse (Lancelot);centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , entonnoir D1 3927.13-4024.23; , technique seul;3979.58;3972.58;4000.58;1.21;7.14;499.80;zone forte a 1.2 R : signal seulement;;;;;
+2026.07.01 04:09:40;XAUUSD;PLAN SIGNAL;achat;M5|2|1782808500;hausse (Lancelot);centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , entonnoir D1 3927.13-4024.23; , technique seul;3982.07;3975.07;4003.07;0.86;7.14;499.80;zone forte a 0.9 R : signal seulement;;;;;
+2026.07.01 04:17:40;XAUUSD;PLAN SIGNAL;achat;H1|3|1782795600;hausse (Lancelot);centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , entonnoir D1 3927.13-4024.23; , technique seul;3969.59;3960.98;3995.42;2.15;5.80;499.38;zone forte a 2.1 R : signal seulement;;;;;
+2026.07.01 05:25:00;XAUUSD;PLAN SIGNAL;achat;M5|5|1782882000;hausse (Lancelot);centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , entonnoir D1 3927.13-4024.23; , technique seul;3974.93;3967.93;3995.93;1.88;7.14;499.80;zone forte a 1.9 R : signal seulement;;;;;
+2026.07.01 09:07:40;XAUUSD;PLAN ORDRE_MARCHE;achat;H1|3|1782795600;hausse (Lancelot);centre D1 Har B 3927.13-4024.23, 0 zone(s) H4 , entonnoir D1 3927.13-4024.23; , technique seul;3964.57;3957.57;3985.57;3.36;7.14;499.80;;;;;;
+2026.07.01 10:05:40;XAUUSD;PLAN ORDRE;achat;M5|2|1782797700;hausse (Lancelot);centre D1 Har B 3927.13-4024.23, 0 zone(s) H4 , entonnoir H4 3937.02-3964.84; , technique seul;3962.64;3955.64;3983.64;3.63;7.14;499.80;;;;;;
+2026.07.01 10:05:40;XAUUSD;BILAN;;H1|3|1782795600;;;;;;;;;;;0.00;BE;;;
+2026.07.01 10:30:40;XAUUSD;PLAN ORDRE;achat;H1|3|1759118400;hausse (Lancelot);centre D1 Har B 3927.13-4024.23, 0 zone(s) H4 , entonnoir D1 3758.57-3833.76; , technique seul;3787.10;3776.81;3817.97;19.53;4.85;499.06;;;;;;
+2026.07.01 10:30:40;XAUUSD;BILAN;;M5|2|1782797700;;;;;;;;;;;0.00;BE;;;

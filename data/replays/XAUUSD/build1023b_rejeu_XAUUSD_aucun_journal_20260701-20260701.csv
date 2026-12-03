@@ -1,0 +1,15 @@
+heure;symbole;evenement;sens;zone;entree;stop;objectif;ratio;lots;resultat;mode;detail;decision;motif;build
+2026.07.01 01:02:20;XAUUSD;SIGNAL;achat;M30|5|1782806400;3983.20;3976.07;4004.59;0.68;7.01;;AUTO;direction hausse , centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , sans entonnoir , zone forte a 0.7 R : signal seulement;;;2026.10.23b
+2026.07.01 04:05:59;XAUUSD;SIGNAL;achat;M15|5|1782808200;3979.58;3972.58;4000.58;1.21;7.14;;AUTO;direction hausse , centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , sans entonnoir , zone forte a 1.2 R : signal seulement;;;2026.10.23b
+2026.07.01 04:09:40;XAUUSD;SIGNAL;achat;M5|2|1782808500;3982.07;3975.07;4003.07;0.86;7.14;;AUTO;direction hausse , centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , sans entonnoir , zone forte a 0.9 R : signal seulement;;;2026.10.23b
+2026.07.01 04:17:40;XAUUSD;SIGNAL;achat;H1|3|1782795600;3969.59;3960.98;3995.42;2.15;5.80;;AUTO;direction hausse , centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , sans entonnoir , zone forte a 2.1 R : signal seulement;;;2026.10.23b
+2026.07.01 05:25:00;XAUUSD;SIGNAL;achat;M5|5|1782882000;3974.93;3967.93;3995.93;1.88;7.14;;AUTO;direction hausse , centre D1 Har B 3927.13-4024.23, 1 zone(s) H4 , sans entonnoir , zone forte a 1.9 R : signal seulement;;;2026.10.23b
+2026.07.01 09:07:40;XAUUSD;ORDRE_MARCHE;achat;H1|3|1782795600;3964.57;3957.57;3985.57;3.36;7.14;;AUTO;direction hausse , centre D1 Har B 3927.13-4024.23, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.01 09:07:40;XAUUSD;REMPLI;achat;H1|3|1782795600;3964.57;;;;7.14;;AUTO;LCT|;;;2026.10.23b
+2026.07.01 09:43:40;XAUUSD;BREAK_EVEN;achat;H1|3|1782795600;3964.57;3964.57;;1.00;7.14;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.07.01 10:05:40;XAUUSD;ORDRE;achat;M5|2|1782797700;3962.64;3955.64;3983.64;3.63;7.14;;AUTO;direction hausse , centre D1 Har B 3927.13-4024.23, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.01 10:05:40;XAUUSD;CLOTURE;achat;H1|3|1782795600;3964.57;;;;7.14;;AUTO;BE;;;2026.10.23b
+2026.07.01 10:07:40;XAUUSD;REMPLI;achat;M5|2|1782797700;3962.64;;;;7.14;;AUTO;LCT|;;;2026.10.23b
+2026.07.01 10:19:40;XAUUSD;BREAK_EVEN;achat;M5|2|1782797700;3962.64;3962.64;;1.00;7.14;;AUTO;BE a 1.0 R;;;2026.10.23b
+2026.07.01 10:30:40;XAUUSD;ORDRE;achat;H1|3|1759118400;3787.10;3776.81;3817.97;19.53;4.85;;AUTO;direction hausse , centre D1 Har B 3927.13-4024.23, 0 zone(s) H4 , sans entonnoir;;;2026.10.23b
+2026.07.01 10:30:40;XAUUSD;CLOTURE;achat;M5|2|1782797700;3962.64;;;;7.14;;AUTO;BE;;;2026.10.23b
