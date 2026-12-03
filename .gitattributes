@@ -1,0 +1,8 @@
+# MT5 files are kept byte-for-byte
+data/** -text
+*.ini binary
+*.xlsx binary
+*.png binary
+*.mq5 text eol=lf
+*.mqh text eol=lf
+*.md text eol=lf
